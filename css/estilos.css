@@ -1,0 +1,112 @@
+body {
+    margin: 0px auto;
+    padding: 20px;
+    font-family: Verdana, Helvetica, sans-serif, system-ui;
+    background-color: rgb(248, 248, 248);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+footer {
+    background-color: white;
+    border-radius: 15px;
+    border: solid 2px rgb(181, 32, 32);
+    margin: 5px auto;
+    max-width: 90%;
+    padding: 0 30px;
+    line-height: 1px;
+    box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+h2 {
+    background-color: rgb(181, 32, 32);
+    color: white;
+    padding: 6px;
+    text-align: center;
+    font-size: 1.5rem;
+    border-radius: 5px;
+
+}
+
+h1,
+h3 {
+    color: rgb(93, 144, 195);
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2), 1px 1px 0px white, 0px 0px 8px rgba(100, 180, 220, 0.4);
+    letter-spacing: 0.7px;
+
+}
+
+h1 {
+    text-align: center;
+}
+
+main {
+    max-width: 1200px;
+    width: 85%;
+    margin: 0 auto;
+}
+
+nav {
+    text-align: center;
+
+}
+
+nav button:hover {
+    background-color: rgb(181, 32, 32);
+    color: white;
+    text-shadow: 1px 1px 2px 2px rgb(73, 73, 73),
+        1px 1px 2px 3px gold;
+    box-shadow: 1px 1px 2px 2px rgb(73, 73, 73),
+        1px 1px 2px 3px rgb(255, 255, 255);
+    transform: scale(1.08);
+
+}
+
+button {
+    background-color: white;
+    border-radius: 5px;
+    border: solid 2px rgb(181, 32, 32);
+    padding: 6px 16px;
+    margin: 5px 45px;
+    color: rgb(181, 32, 32);
+    font-size: 0.9rem;
+    font-weight: 400;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    letter-spacing: 0.7px;
+    font-variant: small-caps;
+    transition: all 0.2s ease;
+    cursor: pointer;
+    box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+a[href^="mailto"]::after {
+    content: url(../img/mail.svg);
+}
+
+a[href^="tel:+"]::before {
+    content: url(../img/teléfono.svg);
+}
+
+a[target="_blank"]::after {
+    content: url(../img/pestaña.svg);
+}
+
+ul {
+    list-style-type: none;
+}
+
+ul li::before {
+    content: "★ ";
+    /* Reemplaza la viñeta con un símbolo */
+    color: #f4a261;
+    font-size: 18px;
+    font-weight: bold;
+    margin-right: 8px;
+}
+
+ul li:hover::before {
+    color: #20e0ca;
+    /* Nuevo color cuando se pasa el ratón */
+}
